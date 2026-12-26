@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yash Patel, computer engineering student</title>
+<meta name="description" content="Yash Patel, computer engineering student at MBIT, CVM University, Anand. Full stack, AI and robotics projects, with the evidence behind each result.">
+<meta name="theme-color" content="#4E1022">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Yash Patel, computer engineering student">
+<meta property="og:description" content="Full stack, AI and robotics projects, with the evidence behind each result.">
+<meta property="og:image" content="https://yashpatel2709.github.io/portfolio-formal/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Yash Patel","email":"mailto:yashkumarpatel2006@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Anand","addressRegion":"Gujarat","addressCountry":"IN"},"affiliation":{"@type":"CollegeOrUniversity","name":"Madhuben & Bhanubhai Patel Institute of Technology, CVM University"},"sameAs":["https://github.com/yashpatel2709","https://www.linkedin.com/in/Yas2709"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to selected work</a>
+<header class="bar">
+  <a class="name" href="#top">Yash Patel</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a class="wide" href="#education">Education</a>
+    <a class="wide" href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+    <a href="Yash-Patel-Resume.pdf">Resume</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="opening">
+  <div class="who">
+    <h1>Yash Patel</h1>
+    <p class="lead">I am a computer engineering student at MBIT, CVM University, in Anand, Gujarat. I build full stack, AI and robotics software, and I record how every result was measured.</p>
+    <p>Open to internships and project work.</p>
+    <p class="actions"><a class="btn" href="mailto:yashkumarpatel2006@gmail.com">Email me</a><a class="btn quiet" href="Yash-Patel-Resume.pdf">Resume (PDF)</a></p>
+  </div>
+  <aside class="plate" aria-label="Summary">
+    <!-- PHOTO: save a portrait as img/photo.jpg, then remove this line and the closing one below.
+    <img class="portrait" src="img/photo.jpg" width="960" height="960" alt="Portrait of Yash Patel">
+    -->
+    <div>
+    <h2>Selected work</h2>
+    <ol>
+      <li><a href="#garud">GARUD</a><span>Drone guidance over a mock minefield</span></li>
+      <li><a href="#pulseflow">PulseFlow</a><span>A shared record for patient, doctor and lab</span></li>
+      <li><a href="#smarty">Smarty</a><span>Attendance by face recognition</span></li>
+      <li><a href="#smart-ai-ca">Smart AI CA</a><span>Offline accounting for Indian GST</span></li>
+    </ol>
+    </div>
+    <dl>
+      <div><dt>Degree</dt><dd>B.Tech Computer Engineering, 2024 to present</dd></div>
+      <div><dt>CGPA</dt><dd>8.46 after semester 4</dd></div>
+      <div><dt>Current</dt><dd>PoC stage, Robofest Gujarat 6.0</dd></div>
+    </dl>
+  </aside>
+</section>
+
+<section class="work" id="work">
+  <div class="intro">
+    <h2>Selected work</h2>
+    <p>Each numbered result has a note that says when and how it was measured, and what it does not show.</p>
+  </div>
+
+  <article id="garud">
+    <h3>GARUD</h3>
+    <dl class="meta">
+      <div><dt>Purpose</dt><dd>Aerial robotics, minefield navigation challenge</dd></div>
+      <div><dt>Status</dt><dd>Selected for the proof-of-concept stage of Robofest Gujarat 6.0. Presented on 18 and 19 December 2026</dd></div>
+      <div><dt>My part</dt><dd>Mine map, route planner, mission simulation, website</dd></div>
+      <div><dt>Team</dt><dd>Person detection, tracking and gestures by Kaival Parekh</dd></div>
+      <div><dt>Built with</dt><dd>Python, OpenCV, YOLO pose, ArUco, Raspberry Pi 5</dd></div>
+      <div><dt>Link</dt><dd><a href="https://yashpatel2709.github.io/Garud-websiteo2/">GARUD website</a></dd></div>
+    </dl>
+    <div class="prose">
+      <p class="first">A drone maps a field of mock mines and guides a person across, without letting them come within one metre of any mine.</p>
+      <p>I wrote the part that decides where it is safe to walk. It turns camera pixels into positions on the ground, confirms each mine over several frames, blocks a ring around it, and searches for a route with A*. If the person strays or a new mine appears, it plans again. If no safe route exists, it says so and tells the person to stop.</p>
+      <p>In a test on drawn video it mapped <button class="ev" data-n="1">20 of 20 mock mines</button><span class="note">Computer-drawn flight over a 40 × 10 m field, 21 December 2026. Largest position error 11.7 cm, no false mines. It is not camera footage.</span>. The project’s checks run <button class="ev" data-n="2">407 automated tests</button><span class="note">Full run on 19 December 2026: 407 passed, none failed.</span>, and person tracking holds <button class="ev" data-n="3">11.7 frames per second</button><span class="note">A ten-minute run on the real board with its camera, 8 December 2026. Peak 71 °C, no slowdown. Detection accuracy has not been scored yet.</span> on a Raspberry Pi 5.</p>
+      <p>GARUD has not flown yet. All flight results so far are simulated.</p>
+    </div>
+    <figure>
+      <img src="img/garud-route.svg" width="400" height="100" alt="Plan of a field with twenty mock mines. A red route bends between their safety rings from the left edge to the right edge.">
+      <figcaption><b>Figure 1.</b> A route from the project’s planner on a made-up field of 40 × 10 m. Dashed rings mark the one-metre limit.</figcaption>
+    </figure>
+  </article>
+
+  <article id="pulseflow">
+    <h3>PulseFlow</h3>
+    <dl class="meta">
+      <div><dt>Purpose</dt><dd>Connected care in one hospital</dd></div>
+      <div><dt>Status</dt><dd>Working prototype with made-up people. Not a medical device</dd></div>
+      <div><dt>My part</dt><dd>Design and development</dd></div>
+      <div><dt>Built with</dt><dd>React 19, TypeScript, Fastify, Zod, PostgreSQL (PGlite), Playwright</dd></div>
+      <div><dt>Link</dt><dd><a href="https://yashx.yash-pulseflow.workers.dev/">Online demonstration</a></dd></div>
+    </dl>
+    <div class="prose">
+      <p class="first">Patient, reception, doctor, lab and pharmacy work from one record, so everyone can see who is responsible for the next step.</p>
+      <p>When a test result is critical, the system holds it before release and shows who has picked it up. Every role sees only what it needs. An AI companion explains reports in plain words, in English, Hindi or Gujarati. It never diagnoses or prescribes, and an emergency always gets a fixed answer.</p>
+      <p>The app is covered by <button class="ev" data-n="4">231 tests</button><span class="note">Server, AI and word-list tests. One of them tries every signed-in address as every other role.</span> and by <button class="ev" data-n="5">22 full walkthroughs</button><span class="note">Automatic runs of the app in Microsoft Edge. One checks accessibility rules on 23 pages, in light and dark. No clinical, legal or security review has been done.</span> in a real browser.</p>
+    </div>
+    <figure>
+      <img src="img/pulseflow-patient.webp" width="1440" height="900" loading="lazy" alt="PulseFlow patient page. A thick line runs from the current visit down through medicines, the doctor and the lab.">
+      <figcaption><b>Figure 2.</b> The patient’s day. The line changes colour when responsibility passes to someone else. The patient is made up.</figcaption>
+    </figure>
+  </article>
+
+  <article id="smarty">
+    <h3>Smarty</h3>
+    <dl class="meta">
+      <div><dt>Purpose</dt><dd>Classroom attendance by face recognition</dd></div>
+      <div><dt>Status</dt><dd>Working application. Began in 2025 as Quickroll, then rewritten</dd></div>
+      <div><dt>Team</dt><dd>With Kaival Parekh</dd></div>
+      <div><dt>Built with</dt><dd>Python, FastAPI, OpenCV (YuNet, SFace), SQLite, JavaScript</dd></div>
+      <div><dt>Link</dt><dd><a href="https://yashpatel2709.github.io/smarty-website/">Website with a simulated classroom</a></dd></div>
+    </dl>
+    <div class="prose">
+      <p class="first">A webcam faces the class. Smarty marks the students it is sure about and asks the teacher about the rest.</p>
+      <p>Everything runs on one computer. Pictures are never saved: the system keeps only encrypted numbers that describe a face, and only with recorded consent. Students can see their own attendance and ask for a correction.</p>
+      <p>From a single frame it recognised <button class="ev" data-n="6">98.8% of attempts</button><span class="note">Test class of 40 from public photographs (Labeled Faces in the Wild), three enrolment pictures each. A real room, camera and class will differ.</span> correctly, and mistook <button class="ev" data-n="7">0.04%</button><span class="note">Same test. The application waits for two linked frames before it marks anyone.</span> for a classmate.</p>
+    </div>
+    <figure>
+      <img src="img/smarty-teacher.webp" width="1280" height="850" loading="lazy" alt="Smarty teacher overview with 80% attendance, weekly bars and the latest marks.">
+      <figcaption><b>Figure 3.</b> The teacher’s overview, with made-up students.</figcaption>
+    </figure>
+  </article>
+
+  <article id="smart-ai-ca">
+    <h3>Smart AI CA</h3>
+    <dl class="meta">
+      <div><dt>Purpose</dt><dd>Offline accounting for Indian GST</dd></div>
+      <div><dt>Status</dt><dd>In progress, version 0.11.0. Made-up data only, not yet checked by an accountant</dd></div>
+      <div><dt>Team</dt><dd>With Kaival Parekh</dd></div>
+      <div><dt>Built with</dt><dd>React, TypeScript, FastAPI, SQLite, Qwen3 4B in Ollama</dd></div>
+    </dl>
+    <div class="prose">
+      <p class="first">A bill, a bank statement or one typed sentence goes in. A local AI reads it, Python calculates, and a person approves every entry.</p>
+      <p>The AI never does the arithmetic. Amounts are kept in whole paise, reports come only from approved entries, and nothing leaves the computer.</p>
+      <p>The government’s offline tool accepted <button class="ev" data-n="8">all nine GSTR-1 files</button><span class="note">One made-up month in Returns Offline Tool 3.2.4, 26 December 2026, with the same totals to the paisa. Nothing was uploaded to the GST portal.</span> of a test month. The reader finds <button class="ev" data-n="9">92 to 95% of values</button><span class="note">New made-up bills in 15 layouts, as clean PDFs. Photos reached 45 to 86% and scans 58 to 68%, which is the current work.</span> on clean PDFs.</p>
+    </div>
+    <figure>
+      <img src="img/smartca-review.webp" width="1440" height="1029" loading="lazy" alt="Smart AI CA review page. A made-up invoice with each value marked, beside the fields the AI filled in.">
+      <figcaption><b>Figure 4.</b> Reviewing a made-up invoice. Each value is marked at its place in the original.</figcaption>
+    </figure>
+  </article>
+
+  <div class="earlier">
+    <h3>Earlier work</h3>
+    <div><h4>Coastal Threat Alert System</h4><p>A map of coastal risk that finds unusual readings and forecasts 12 hours ahead. React, Leaflet, Flask, Supabase, scikit-learn, Prophet.</p></div>
+    <div><h4>Disaster Education App</h4><p>Built for Smart India Hackathon. Lessons for students, a dashboard for teachers, and flood risk from a Python model. React, Next.js, Fastify, Firebase.</p></div>
+  </div>
+</section>
+
+<section class="record" id="education">
+  <h2>Education and achievements</h2>
+  <dl>
+    <div><dt>B.Tech in Computer Engineering</dt><dd>Madhuben &amp; Bhanubhai Patel Institute of Technology (MBIT), CVM University, Anand. 2024 to present. CGPA 8.46 after semester 4.</dd></div>
+    <div><dt>Robofest Gujarat 6.0</dt><dd>GARUD selected for the proof-of-concept stage, 2026.</dd></div>
+    <div><dt>Smart India Hackathon</dt><dd>Qualified through the college selection round.</dd></div>
+    <div><dt>IEEE</dt><dd>Student Member.</dd></div>
+    <div><dt>Mathematics Club, MBIT</dt><dd>Documentation Head.</dd></div>
+    <div><dt>Basketball</dt><dd>State-level champion.</dd></div>
+  </dl>
+</section>
+
+<section class="record" id="skills">
+  <h2>Technical skills</h2>
+  <table>
+    <thead><tr><th scope="col">Area</th><th scope="col">Tools</th><th scope="col">Used in</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Languages</th><td>Python, TypeScript, JavaScript</td><td>All four main projects. Also C and C++</td></tr>
+      <tr><th scope="row">Web interfaces</th><td>React, Vite, HTML, CSS, Figma</td><td>PulseFlow, Smart AI CA, Smarty</td></tr>
+      <tr><th scope="row">Servers and data</th><td>FastAPI, Fastify, SQLite, PostgreSQL</td><td>PulseFlow, Smarty, Smart AI CA</td></tr>
+      <tr><th scope="row">AI and vision</th><td>OpenCV, local and online language models</td><td>GARUD, Smarty, Smart AI CA, PulseFlow</td></tr>
+      <tr><th scope="row">Robotics</th><td>Route planning, simulation, Raspberry Pi</td><td>GARUD</td></tr>
+      <tr><th scope="row">Practice</th><td>Automated testing, Git, GitHub, Docker basics</td><td>All four main projects</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact</h2>
+  <div>
+    <p class="mail"><a href="mailto:yashkumarpatel2006@gmail.com">yashkumarpatel2006<wbr>@gmail.com</a></p>
+    <p class="more"><a href="https://www.linkedin.com/in/Yas2709">LinkedIn</a><a href="https://github.com/yashpatel2709">GitHub</a><a href="Yash-Patel-Resume.pdf">Resume (PDF)</a></p>
+    <p>Anand, Gujarat, India</p>
+  </div>
+</section>
+</main>
+<footer>© 2026 Yash Patel</footer>
+<script src="notes.js" defer></script>
+</body>
+</html>
