@@ -118,12 +118,12 @@ dialog :focus-visible{outline-color:#fff}
 figcaption{font:400 .95rem/1.5 var(--sans);color:var(--soft);margin-top:.9rem;max-width:46rem}
 figcaption b{color:var(--text);font-weight:600}
 html:not(.js) .note{display:block;margin:.4rem 0}
-@media(min-width:1180px){
+@media(min-width:1260px){
   .js .note{float:right;clear:right;width:15.5rem;margin:.25rem -19.5rem 1.1rem 0;padding-left:.9rem;border-left:2px solid var(--rule);transition:border-color .15s,color .15s}
   .js .note.lit{border-color:var(--note);color:var(--text)}
   .ev{cursor:help}
 }
-@media(max-width:1179.98px){
+@media(max-width:1259.98px){
   .js .note{display:none}
   .js .note.open{display:block;margin:.6rem 0 .8rem;padding:.7rem .9rem;background:var(--tint);border-left:2px solid var(--note);color:var(--text)}
   .body{grid-template-columns:13rem minmax(0,1fr);column-gap:3rem}

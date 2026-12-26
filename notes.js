@@ -1,7 +1,7 @@
 /* Evidence notes. Wide screens show them in the margin; narrow ones open them in place. */
 (() => {
   document.documentElement.classList.add('js');
-  const wide = matchMedia('(min-width: 1180px)'), all = [...document.querySelectorAll('.ev')];
+  const wide = matchMedia('(min-width: 1260px)'), all = [...document.querySelectorAll('.ev')];
   all.forEach(b => {
     const note = b.nextElementSibling;
     b.type = 'button'; note.id = 'note-' + b.dataset.n; note.dataset.n = b.dataset.n;
