@@ -15,4 +15,12 @@
     else b.setAttribute('aria-expanded', b.nextElementSibling.classList.contains('open'));
   });
   wide.addEventListener('change', sync); sync();
+
+  // screenshots open larger; without JavaScript the link opens the picture itself
+  const box = document.querySelector('#zoom'), big = box.querySelector('img');
+  document.querySelectorAll('.zoom').forEach(a => a.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); big.src = a.href; big.alt = a.querySelector('img').alt; box.showModal();
+  }));
+  box.addEventListener('click', e => { if (e.target !== big) box.close(); });
 })();
